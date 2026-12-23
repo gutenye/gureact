@@ -2,6 +2,6 @@
   "name": "gureact",
   "private": true,
   "devDependencies": {
-    "@gutenye/script.js": "^7.2.1"
+    "@gutenye/script.js": "^9.6.1"
   }
 }
